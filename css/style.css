@@ -1,0 +1,107 @@
+:root {
+  --main-bg-color: brown;
+  font-size: clamp(0.9375rem, 0.9119rem + 0.1136vw, 1rem);
+  font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+a{
+    text-decoration: none; /* remove o sublinhado dos links */
+    color: black; /* altera a cor de todos os links das páginas */
+}
+
+/* ------------------- Header ---------------------- */
+
+header {
+  padding: 3vw 10vw 3vw 10vw;
+}
+
+header nav {
+display: flex;
+justify-content: space-between;
+align-items: center;
+}
+
+header nav h1 {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+header nav ul {
+  display: flex;
+}
+
+header nav ul li {
+  margin: 0 13px;
+}
+
+header nav ul li.atual a {
+  color: #FB2E86;
+}
+
+section.banner {
+  display: flex;
+  background-color: #F2F0FF;
+  padding: 3vw 10vw;
+}
+
+section.banner div h3 {
+  color: #FB2E86;
+  font-weight: bold;
+  font-size: small;
+  margin: 6px 0;
+}
+
+section.banner div h2 {
+  font-weight: bold;
+  font-size: 3rem;
+}
+
+section.banner p {
+  color: #8A8FB9;
+  font-size: 0.8rem;
+  margin: 10px 0;
+}
+
+section.banner div p button {
+  background-color: #FB2E86;
+  border-radius: 2px;
+  padding: 10px 30px;
+  font-size: 1rem;
+  color: white;
+}
+
+section.banner p.botao {
+  margin: 3vw 0 0 0;
+}
+
+section.banner div.imagem {
+  width: 50rem;
+  margin: 0 0 0 10%;
+}
+
+section.products h2 {
+  text-align: center;
+  font-size: 2rem;
+  font-weight: bold;
+  color: #1A0B5B;
+  margin: 3vw;
+}
+
+section.products ul {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+
+section.products ul li {
+  width: 30%; 
+}
+
+section.products ul li p {
+  background-color: #F7F7F7;
+  text-align: center;
+}
+
+section.products ul li h3 {
+  color: #151875;
+  margin: 15px;
+}
